@@ -8,7 +8,7 @@
       - [Unit Editor](https://github.com/S9-L/FMWSaveManager/wiki/Unit-Editor)
       - [Character Editor](https://github.com/S9-L/FMWSaveManager/wiki/Character-Editor)
     - [Items Editor](https://github.com/S9-L/FMWSaveManager/wiki/Items-Editor)
-    - [NG+ Carryover Editor](https://github.com/S9-L/FMWSaveManager/wiki/NG--Carryover-Editor)
+    - [New Game Plus Carryover Editor](https://github.com/S9-L/FMWSaveManager/wiki/NG--Carryover-Editor)
     - [Bonus Stats Editor](https://github.com/S9-L/FMWSaveManager/wiki/Bonus-Stats-Editor)
     - [Chapter Clear Stats Editor](https://github.com/S9-L/FMWSaveManager/wiki/Chapter-Clear-Stats-Editor)
     - [Event Flags Editor](https://github.com/S9-L/FMWSaveManager/wiki/Event-Flags-Editor)
