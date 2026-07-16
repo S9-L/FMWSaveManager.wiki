@@ -1,5 +1,10 @@
 ## Overview
-The first main feature solves a longstanding problem regarding save compatiblity among versions for Complete Box. When the Switch version of DoSD released in 2022, the save format was changed to address previous issues and architectural changes as part of a migration in two parts: 1. the upgrade from Game Maker 8 to Game Maker Studio 2, as well as the jump from the Windows OS to Switch. As a result, this meant you could not use saves from the PC Doujin Release of CB on Switch. This has remained the same for the Steam release, where its saves mirror the exact same format as Switch saves. 
+The first main feature solves a longstanding problem regarding save compatiblity among versions for Complete Box. When the Switch version of DoSD released in 2022, the save format was changed to address previous issues and architectural changes as part of a migration in two parts: 
+
+1. The upgrade from Game Maker 8 to Game Maker Studio 2.
+2. The jump from the Windows OS to Switch. 
+
+As a result, this meant you could not use saves from the PC Doujin Release of CB on Switch. This has remained the same for the Steam release, where its saves mirror the exact same format as Switch saves. 
 
 With the newly implemented save manager, any player can now import a compatible Doujin Complete Box save into the Switch/Steam save format. If you haven't already, review the compatibility table in the GitHub repo README to see which versions are supported for the save import.
 
