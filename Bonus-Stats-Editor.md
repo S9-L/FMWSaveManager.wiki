@@ -21,12 +21,19 @@ None of the stats controlled here are displayed by the vanilla game. Again, you'
 
 This short list summarizes what each displayed stat in the editor is tracking:
 
-General: Number of Vegetable Items eaten
-Aya: Number of Photos Taken using the "Danmaku Photography" MAP attack
-General: Number of Dream Spirits cast by characters
-Toyohime: Number of times the Wave Guider Fan regular + MAP attack was used
-Mehko: Number of Sheep Counters used for her Personal Commands
-Makura: Number of times the Sweet Dreams attack was used
-Akyu: Total points accumulated from performing certain actions that go towards unlocking Akyu as a fieldable unit
-Lily: Total points accumulated from performing certain actions that go towards unlocking Lily Black as a fieldable unit
+- General: Number of Vegetable Items eaten
+
+- Aya: Number of Photos Taken using the "Danmaku Photography" MAP attack
+
+- General: Number of Dream Spirits cast by characters
+
+- Toyohime: Number of times the Wave Guider Fan regular + MAP attack was used
+
+- Mehko: Number of Sheep Counters used for her Personal Commands
+
+- Makura: Number of times the Sweet Dreams attack was used
+
+- Akyu: Total points accumulated from performing certain actions that go towards unlocking Akyu as a fieldable unit
+
+- Lily White: Total points accumulated from performing certain actions that go towards unlocking Lily Black as a fieldable unit
 
