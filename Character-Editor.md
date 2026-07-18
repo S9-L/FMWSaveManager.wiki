@@ -40,18 +40,20 @@ Edit the selected character's current Kills. As a reminder, 50 or more Kills bes
 On modded versions, there are also 2 extra bonuses for Kill totals restored from the original FMW games: Ace Bonus and Top Ace Bonus. Ace Bonus gives +5 initial Power for any character that has 50 or more Kills, while Top Ace Bonus gives an additional +5 Power for the character that has the greatest Kill total.
 
 #### Current WP
-Edit the selected character's invested Ex-P/WP total that determines the Ex-P/WP upgrade level. The following thresholds detail how much Ex-P/WP is required to reach each upgrade level:
+Edit the selected character's invested Ex-P/WP total that determines the Ex-P/WP upgrade level. The following table details how much Ex-P/WP is required to reach each upgrade level:
 
-Ex-P/WP Level 1: 30
-Ex-P/WP Level 2: 80
-Ex-P/WP Level 3: 140
-Ex-P/WP Level 4: 210
-Ex-P/WP Level 5: 290
-Ex-P/WP Level 6: 400
-Ex-P/WP Level 7: 520
-Ex-P/WP Level 8: 670
-Ex-P/WP Level 9: 830
-Ex-P/WP Level 10: 1000
+| Ex-P/WP Level | Points Required |
+| :---: | :---: |
+| Level 1 | 30 |
+| Level 2 | 80 |
+| Level 3 | 140 |
+| Level 4 | 210 |
+| Level 5 | 290 |
+| Level 6 | 400 |
+| Level 7 | 520 |
+| Level 8 | 670 |
+| Level 9 | 830 |
+| Level 10 | 1000 |
 
 Similar to the unit upgrade fields, the current WP field is bound to a max of 1000 for parity with the expected in-game max value.
 
@@ -78,7 +80,7 @@ See the bottom of this page for some example skill builds.
 >
 > The Steam version, compiled in GM 2023, will accept `undefined` as an argument for the source string, and `string_count` will always return 0 as there can never be a substring to check for in `undefined`. In contrast, the Switch version, compiled in GM 2022, will throw a runtime error that complains the passed `undefined` data type does not match with the expected `string` data type for the source string. The game will then crash with a FATAL error message after the runtime error is thrown. This means that any invalid skill ID that is present in the 8th slot of any character will always crash the game on the Switch version.
 >
-> Yoyogames has announced (https://github.com/YoYoGames/GameMaker-Bugs#1-update-gamemaker-if-required-check-your-logs) they have no plans to fix bugs in the LTS version for GM 2022, so this bug will need to be accounted for when editing skills in Switch saves. The other solution would be to update the Switch version to GM 2023 to set parity with the Steam version; however, this is far outside the scope and responsibility of modding to perform that kind of migration.
+> Yoyogames has [announced](https://github.com/YoYoGames/GameMaker-Bugs#1-update-gamemaker-if-required-check-your-logs) they have no plans to fix bugs in the LTS version for GM 2022, so this bug will need to be accounted for when editing skills in Switch saves. The other solution would be to update the Switch version to GM 2023 to set parity with the Steam version; however, this is far outside the scope and responsibility of modding to perform that kind of migration.
 
 ### Stat Bonuses
 Edit the number of points invested into each character stat (Melee/CQB, Range, Skill, Defense, Evade, Accuracy) for the selected character. Works mostly the same way as it does when investing in-game. 
