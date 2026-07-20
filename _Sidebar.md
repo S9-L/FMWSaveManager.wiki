@@ -15,6 +15,7 @@
 
 ### Guides
   - [Character Morphing](https://github.com/S9-L/FMWSaveManager/wiki/Character-Morphing)
+  - [Custom Unit BGM](https://github.com/S9-L/FMWSaveManager/wiki/Custom-Unit-BGM)
 
 ### Miscellaneous
   - [FAQs](https://github.com/S9-L/FMWSaveManager/wiki/FAQs)
