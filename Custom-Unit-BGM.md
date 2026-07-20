@@ -14,7 +14,7 @@ This is a short tutorial that explains how to set custom unit BGM that plays in 
 
 3. Copy the base internal name taken from your custom song's filename. This is all text before the `(` denoting the loop point [ex: `Yukari's_IaMP_Theme`].
 
-4. Using the save manager, open your save file and navigate to the Unit Editor.
+4. Using the save manager, open your save file and navigate to the Unit Editor under the Entities tab.
 
 5. Select your desired unit entry from the list to change their BGM.
 
