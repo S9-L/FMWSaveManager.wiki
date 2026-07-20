@@ -13,6 +13,9 @@
     - [Chapter Clear Stats Editor](https://github.com/S9-L/FMWSaveManager/wiki/Chapter-Clear-Stats-Editor)
     - [Event Flags Editor](https://github.com/S9-L/FMWSaveManager/wiki/Event-Flags-Editor)
 
+### Guides
+  - [Character Morphing](https://github.com/S9-L/FMWSaveManager/wiki/Character-Morphing)
+
 ### Miscellaneous
   - [FAQs](https://github.com/S9-L/FMWSaveManager/wiki/FAQs)
   - [Save File Format](https://github.com/S9-L/FMWSaveManager/wiki/Save-File-Format)
