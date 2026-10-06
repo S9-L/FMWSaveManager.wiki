@@ -5,7 +5,7 @@ This is a short tutorial that explains how to set custom unit BGM that plays in 
 ## Prerequisites
 - Modding version that supports loading custom BGM from `fmw_dosd/modData/data6-4` through LayeredFS.
 - The `gsw` save file to change set unit BGM.
-- Optional: Internal filename reference of songs present in the vanilla game, located at this [documentation page](https://github.com/S9-L/fmw_docs/blob/main/Docs/InternalSongNames.md). Useful if you want to change unit BGM to other songs from vanilla.
+- **Optional** - Internal filenames of songs present in the vanilla game, recorded at this [documentation page](https://github.com/S9-L/fmw_docs/blob/main/Docs/InternalSongNames.md). Useful if you want to change unit BGM to other songs from vanilla. Copy an internal filename (string beginning with the text `bgm_`) from the reference page and paste it into the `Unit BGM` field to change the song accordingly.
 
 ## Instructions
 
